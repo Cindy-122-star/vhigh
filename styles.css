@@ -50,4 +50,19 @@ body.theme-unpleasant-high .condition-landing,body.theme-unpleasant-low .conditi
 
 
 /* Move the shared exit control into the upper right of the task interaction panel. */
-.nav{gap:0}.main-panel{position:relative}.main-panel>.exit-button{position:absolute;z-index:4;top:12px;right:22px;margin:0;padding:6px 9px;border:1px solid #dce4df;border-radius:3px;background:#fff;color:#64746b;font-size:10px;font-weight:600;box-shadow:0 1px 3px #18333b0a}.main-panel>.exit-button:hover{background:#f3f7f1;border-color:#b7c8b9;color:#40564a}.main-panel>.exit-button:focus-visible{outline:3px solid #9cba60;outline-offset:2px}.main-panel>.panel-head{padding-right:100px}.main-panel>.screen>.panel-head{padding-right:100px}.main-panel .task-top{padding-right:96px}@media(max-width:480px){.main-panel>.exit-button{top:9px;right:17px;padding:5px 8px;font-size:9px}.main-panel{padding-top:20px}.main-panel>.screen>.panel-head,.main-panel>.panel-head{padding-right:88px}}
+.nav{gap:0}.main-panel{position:relative}.main-panel>.exit-button{position:absolute;z-index:4;top:12px;right:22px;margin:0;padding:6px 9px;border:1px solid #dce4df;border-radius:3px;background:#fff;color:#64746b;font-size:10px;font-weight:600;box-shadow:0 1px 3px #18333b0a}.main-panel>.exit-button:hover{background:#f3f7f1;border-color:#b7c8b9;color:#40564a}.main-panel>.exit-button:focus-visible{outline:3px solid #9cba60;outline-offset:2px}.main-panel>.panel-head{padding-right:100px}.main-panel>.screen>.panel-head{padding-right:100px}.main-panel .task-top{padding-right:0;margin-right:0}.main-panel .task-top .review-article{order:3;margin-left:auto;margin-right:0;border:1px solid #d7e1d8;background:#f6f8f4;color:#536b5b;border-radius:3px;padding:8px 13px;font-size:11px;font-weight:600}.main-panel>.exit-button{right:22px;border:2px solid #b85b4b;background:#fff7f5;color:#9b4035;border-radius:3px;padding:7px 12px;font-size:11px;font-weight:700;box-shadow:none}.main-panel>.exit-button:hover{background:#fce9e5;border-color:#963c32;color:#7e3028}.main-panel .task-top .review-article:focus-visible{outline:3px solid #9cba60;outline-offset:2px}@media(max-width:480px){.main-panel>.exit-button{top:9px;right:17px;padding:5px 8px;font-size:9px}.main-panel{padding-top:20px}.main-panel>.screen>.panel-head,.main-panel>.panel-head{padding-right:88px}}
+
+/* Keep task-page controls in separate, non-overlapping rows. */
+.main-panel:has(#task.active)>.exit-button{top:14px;right:22px}
+.main-panel:has(#task.active) #task .task-top{padding-top:44px;min-height:88px;align-items:flex-start;gap:10px}
+.main-panel:has(#task.active) #task .task-top .review-article{flex:0 0 auto}
+@media(max-width:600px){.main-panel .task-top{padding-right:0}.main-panel>.exit-button{right:17px}.main-panel .task-top .review-article{padding:8px 13px}.main-panel:has(#task.active) #task .task-top{padding-top:48px;min-height:96px;flex-wrap:wrap}}
+
+
+/* Compact, recognizable close control in the top-right corner. */
+.main-panel>.exit-button{width:36px;height:36px;display:grid;place-items:center;padding:0;border:1px solid #d9aaa3;border-radius:50%;background:#fffafa;color:#bd8078;font-size:25px;font-weight:400;line-height:1;box-shadow:0 1px 4px #18333b14}
+.main-panel>.exit-button:hover{background:#fbefed;border-color:#c58d85;color:#a96860}
+.main-panel>.exit-button:focus-visible{outline:3px solid #9cba60;outline-offset:3px}
+.main-panel:has(#task.active)>.exit-button{top:14px;right:22px;border-color:#d9aaa3;background:#fffafa;color:#bd8078}
+.main-panel:has(#task.active)>.exit-button:hover{background:#fbefed;border-color:#c58d85;color:#a96860}
+@media(max-width:600px){.main-panel>.exit-button{width:34px;height:34px;font-size:24px}.main-panel:has(#task.active)>.exit-button{right:17px}}
